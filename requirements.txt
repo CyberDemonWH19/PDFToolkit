@@ -1,0 +1,18 @@
+# PDF Toolkit — Python dependencies
+# Install with: pip install -r requirements.txt
+# After installing pywin32 on Windows, run:
+#   python Scripts/pywin32_postinstall.py -install
+
+sv-ttk
+pypdf
+Pillow
+pymupdf
+pdf2docx
+python-pptx
+pdfplumber
+pytesseract
+pandas
+openpyxl
+opencv-python
+pywin32
+fpdf2
